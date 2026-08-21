@@ -85,7 +85,7 @@ cd dashboard && streamlit run app.py
 docker compose up --build   # http://localhost:8501
 ```
 
-Cloud deployment: see `deploy/DEPLOYMENT.md`.
+Render Deployment https://churn-sentiment-project.onrender.com
 
 ## Datasets
 
