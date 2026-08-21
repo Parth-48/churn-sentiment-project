@@ -1,0 +1,9 @@
+# Pinned to exact versions verified working together during development
+# (full requirements.txt at project root includes notebook/dev tooling too)
+pandas==3.0.2
+numpy==2.4.4
+scikit-learn==1.8.0
+xgboost==3.2.0
+matplotlib==3.10.8
+scipy==1.17.1
+streamlit==1.61.1

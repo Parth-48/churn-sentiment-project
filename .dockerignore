@@ -1,0 +1,12 @@
+notebooks/
+data/churn_behavioral.csv
+data/reviews_text.csv
+data/processed/churn_cleaned.csv
+data/processed/reviews_cleaned.csv
+data/processed/churn_with_personas.csv
+models/*.pkl.bak
+__pycache__/
+*.pyc
+.git/
+.ipynb_checkpoints/
+*.log

@@ -1,0 +1,11 @@
+pandas
+numpy
+scikit-learn==1.8.0
+gensim
+xgboost
+matplotlib
+scipy
+streamlit
+jupyter
+nbformat
+nbconvert
